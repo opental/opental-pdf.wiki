@@ -1,4 +1,5 @@
 # Commands
 
-|| Command || Target || Value || Description ||
+| Command | Target | Value | Description |
+|---------|--------|-------|-------------|
 | open | | | |
